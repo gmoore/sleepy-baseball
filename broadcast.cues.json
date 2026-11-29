@@ -1,0 +1,41 @@
+{
+  "audio": "broadcast.mp3",
+  "duration_ms": 59360,
+  "cues": [
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 23520,
+      "line": 5,
+      "speaker": "WALT",
+      "context": ". Here's the first pitch of the inning. Fastball a little outside. Ball one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 31760,
+      "line": 7,
+      "speaker": "WALT",
+      "context": "to dig in. Schultz winds and delivers. Low. Ball two."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 39440,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "The two-oh delivery. Fastball over the middle of the plate. S"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 48320,
+      "line": 13,
+      "speaker": "WALT",
+      "context": "Schultz gets his sign. Here's the pitch."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 57120,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "steps to his left. He's underneath it. Makes the catch. One man away."
+    }
+  ]
+}

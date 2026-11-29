@@ -1,0 +1,62 @@
+{
+  "audio": "broadcast_1.mp3",
+  "duration_ms": 160000,
+  "cues": [
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 11920,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "rn. Here's the windup and the delivery. Low and outside. Ball one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 18320,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "Wexler digs in again. Schultz delivers. Fastball over the outside corner. Strike"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 29760,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "Here's the one-one pitch. Wexler swings and misses. One ball and t"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 44320,
+      "line": 13,
+      "speaker": "WALT",
+      "context": "The one-two delivery. Fastball a little high. Two and two."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 76320,
+      "line": 21,
+      "speaker": "WALT",
+      "context": "er waiting. Schultz winds and delivers. Swing and a foul ball straight back into"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 96320,
+      "line": 27,
+      "speaker": "WALT",
+      "context": "Schultz with the delivery. Wexler swings. Foul ball down the first-"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 111920,
+      "line": 33,
+      "speaker": "WALT",
+      "context": "Here's the pitch. Wexler gets a piece of it. Foul ball off"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 143920,
+      "line": 41,
+      "speaker": "WALT",
+      "context": "kes. Schultz winds. Here's the delivery."
+    }
+  ]
+}
