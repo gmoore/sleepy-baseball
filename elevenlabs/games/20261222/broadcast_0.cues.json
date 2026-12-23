@@ -1,0 +1,167 @@
+{
+  "audio": "broadcast_0.mp3",
+  "duration_ms": 189840,
+  "cues": [
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 8480,
+      "line": 1,
+      "speaker": "WALT",
+      "context": "illers are batting against Ron Darling. Eddie McCarthy, the shortstop, will lead"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 15280,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "ling comes set. Here\u2019s the first pitch. Low and outside, ball one. McCarthy digs"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 26400,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "is sign. [PAUSE] Here\u2019s the one and oh. A line drive into center field. McCarthy"
+    },
+    {
+      "tag": "baseball_crowd_light_applause",
+      "time_ms": 30240,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "er field. McCarthy has himself a single."
+    },
+    {
+      "tag": "baseball_organ_short_1",
+      "time_ms": 32800,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "That brings up Louie Novak. McCarthy takes his lead off first, and t"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 41200,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "looks him back, now the pitch to Novak. Ball one. [PAUSE] The next delivery. Bun"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 44080,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "k. Ball one. [PAUSE] The next delivery. Bunted sharply off the bat, right side a"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 49280,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "ver toward short. They\u2019ll only get one. Novak is aboard with a single, and McCar"
+    },
+    {
+      "tag": "baseball_crowd_light_applause",
+      "time_ms": 53200,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "ngle, and McCarthy moves down to second."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 67040,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "has the sign. [PAUSE] Here\u2019s the pitch. Strike one. McGee steps out and looks do"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 73760,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "ase line. [PAUSE] The 0 and 1 delivery. Strike two. The crowd settles in here at"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 81360,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "from the stretch. Here\u2019s the next one. Swing and a miss, and McGee is out on st"
+    },
+    {
+      "tag": "baseball_organ_short_2",
+      "time_ms": 90160,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "now. Runners still on first and second. Darling takes a moment on the mound. [PA"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 93840,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "ment on the mound. [PAUSE] He delivers. Strike one. [PAUSE] Herr waits, bat held"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 99760,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "t held high. [PAUSE] The 0 and 1 pitch. Strike two. [PAUSE] McCarthy is back at"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 108200,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "rked ahead. [PAUSE] Here\u2019s the 0 and 2. And there\u2019s a pickoff move to second. Mc"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 110320,
+      "line": 11,
+      "speaker": "WALT",
+      "context": ". And there\u2019s a pickoff move to second. McCarthy is caught. The throw goes from"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 129280,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "ready again. [PAUSE] Here\u2019s the pitch. A ground ball through the shortstop hole"
+    },
+    {
+      "tag": "baseball_crowd_light_applause",
+      "time_ms": 138960,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "have runners at first and second again."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 148800,
+      "line": 17,
+      "speaker": "WALT",
+      "context": "USE] Here\u2019s the first one to Pendleton. Ball one. [PAUSE] Herr takes a little le"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 159560,
+      "line": 17,
+      "speaker": "WALT",
+      "context": "ooks in, gets the sign, and comes home. A deep fly ball to left field. Hennessey"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 168520,
+      "line": 17,
+      "speaker": "WALT",
+      "context": "the warning track. [PAUSE] He\u2019s got it. And that retires the side."
+    },
+    {
+      "tag": "baseball_crowd_light_applause",
+      "time_ms": 170400,
+      "line": 17,
+      "speaker": "WALT",
+      "context": "He\u2019s got it. And that retires the side."
+    }
+  ]
+}

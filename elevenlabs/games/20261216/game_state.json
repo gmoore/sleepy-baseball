@@ -1,0 +1,96 @@
+
+{
+  "game_id": "1949-CRM-FWF-001",
+  "broadcast_year": 1949,
+  "home_team": "FWF",
+  "away_team": "CRM",
+  "venue": "Foundry Park",
+  "radio_station": {
+    "call_sign": "WFWA",
+    "frequency": 758,
+    "band": "AM"
+  },
+  "announcer_context": {
+    "WALT": {
+      "name": "Walter Mercer",
+      "nickname": "Walt",
+      "background": "Foundrymen radio announcer since 1946"
+    },
+    "FRITZ": {
+      "name": "Frank Hollander",
+      "nickname": "Fritz",
+      "background": "Former Foundrymen catcher"
+    }
+  },
+  "inning": 7,
+  "half": "top",
+  "batting_team": "CRM",
+  "fielding_team": "FWF",
+  "score": {
+    "CRM": 1,
+    "FWF": 0
+  },
+  "outs": 0,
+  "count": {
+    "balls": 0,
+    "strikes": 0
+  },
+  "baserunners": {
+    "first": null,
+    "second": null,
+    "third": null
+  },
+  "active_pitchers": {
+    "CRM": "Bill Hanrahan",
+    "FWF": "Melvin Schultz"
+  },
+  "pitcher_batting_slots": {
+    "CRM": {
+      "order": 9,
+      "name": "Bill Hanrahan"
+    },
+    "FWF": {
+      "order": 9,
+      "name": "Melvin Schultz"
+    }
+  },
+  "next_batter": {
+    "CRM": 7,
+    "FWF": null
+  },
+  "lineup_overrides": {
+    "CRM": [],
+    "FWF": []
+  },
+  "source_team_mapping": {
+    "NYM": "CRM"
+  },
+  "source_player_mapping": {
+    "Gary Carter": "Charlie Wexler",
+    "Howard Johnson": "Roy Pritchard",
+    "Kevin Elster": "Bill Hanrahan",
+    "Ron Darling": "Eddie McCarthy",
+    "José DeLeón": "Melvin Schultz"
+  },
+  "source_format": {
+    "score_orientation": "batting_team_first",
+    "pitch_count_orientation": "before_final_pitch",
+    "additional_pitch_codes": {}
+  },
+  "inning_totals_before_input": {
+    "runs": 0,
+    "hits": 0,
+    "errors": 0,
+    "pitches": 0
+  },
+  "broadcast_context": {
+    "begins_new_half_inning": true,
+    "begins_new_game": false,
+    "time_of_day": null,
+    "weather": null,
+    "attendance": null,
+    "last_organ_variant": null,
+    "station_identification_requested": true,
+    "previous_game_notes": []
+  }
+}

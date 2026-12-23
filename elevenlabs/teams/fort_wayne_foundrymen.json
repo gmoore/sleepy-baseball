@@ -1,0 +1,74 @@
+
+{
+  "team_id": "FWF",
+  "name": "Fort Wayne Foundrymen",
+  "short_name": "Foundrymen",
+  "city": "Fort Wayne",
+  "state": "Indiana",
+  "default_batting_order": [
+    {"order": 1, "name": "Ray Gallagher", "nickname": "Red", "position": "CF"},
+    {"order": 2, "name": "Alfred Becker", "nickname": "Al", "position": "SS"},
+    {"order": 3, "name": "Joe DiMarco", "position": "RF"},
+    {"order": 4, "name": "Stanley Barlow", "nickname": "Stan", "position": "1B"},
+    {"order": 5, "name": "Frank Hennessey", "position": "LF"},
+    {"order": 6, "name": "Wally Peterson", "position": "3B"},
+    {"order": 7, "name": "Dutch Van Horn", "position": "C"},
+    {"order": 8, "name": "Harry Lindstrom", "position": "2B"},
+    {"order": 9, "name": null, "position": "P"}
+  ],
+  "starting_pitchers": [
+    {"name": "Bob McMillan", "nickname": "Lefty"},
+    {"name": "Frank Zajac"},
+    {"name": "Eddie Kline"},
+    {"name": "Walter Rooney"},
+    {"name": "Carl Sorensen", "nickname": "Red"}
+  ],
+  "relief_pitchers": [
+    {"name": "Joe Kearns"},
+    {"name": "Melvin Schultz"},
+    {"name": "Art Brennan"},
+    {"name": "Pete Donahue"},
+    {"name": "Charlie Lund"},
+    {"name": "Nick Ferraro"},
+    {"name": "Roy McGuire"},
+    {"name": "Gordon Hayes"}
+  ],
+  "reserve_players": [
+    {"name": "Sammy Russo", "position": "C"},
+    {"name": "Clarence Burke", "nickname": "Clancy", "position": "IF"},
+    {"name": "Vic Anderson", "position": "OF"},
+    {"name": "Benny Walsh", "position": "UTIL"}
+  ],
+  "home_ballpark": {
+    "name": "Foundry Park",
+    "city": "Fort Wayne",
+    "state": "Indiana",
+    "features": [
+      "Weathered wooden grandstand",
+      "Wooden bleachers",
+      "Shaded box seats",
+      "Brick outfield walls",
+      "Manually operated scoreboard",
+      "Natural grass playing surface",
+      "Dirt basepaths and warning track",
+      "Factory rooftops beyond the outfield",
+      "Industrial smokestacks visible from the stands"
+    ],
+    "atmosphere": {
+      "spectators": "Predominantly local working-class baseball fans",
+      "vendors": [
+        "Peanuts",
+        "Popcorn",
+        "Coca-Cola"
+      ],
+      "music": "Occasional ballpark organ music"
+    }
+  },
+  "radio_station": {
+    "call_sign": "WFWA",
+    "frequency": 758,
+    "band": "AM",
+    "spoken_frequency": "seven fifty-eight",
+    "station_identification": "You're listening to Foundrymen baseball on WFWA, seven fifty-eight on your radio dial."
+  }
+}

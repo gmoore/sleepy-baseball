@@ -1,0 +1,174 @@
+{
+  "audio": "broadcast_0.mp3",
+  "duration_ms": 188800,
+  "cues": [
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 6293,
+      "line": 1,
+      "speaker": "WALT",
+      "context": "WA, thirteen-twenty on your radio dial. We go to the top of the seventh here at"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 24400,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "kes his sign. The windup and the pitch. Swung on and missed \u2014 strike one. [long_"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 32240,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "the rubber. He comes set. The delivery. Another swinging strike, and it's nothin"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 38400,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "ng_pause] Now the windup and the pitch. Foul fly down the third base line into f"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 42686,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "line into foul territory. [long_pause] Third baseman hangs back and he makes th"
+    },
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 46400,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "s back and he makes the catch. One away."
+    },
+    {
+      "tag": "baseball_organ_short_2",
+      "time_ms": 51040,
+      "line": 7,
+      "speaker": "WALT",
+      "context": "Next up, batting eighth for Cedar Rapids"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 59307,
+      "line": 7,
+      "speaker": "WALT",
+      "context": "ooks in for the sign. Here's the pitch. Called strike one. [long_pause] He comes"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 66960,
+      "line": 7,
+      "speaker": "WALT",
+      "context": "all one. [long_pause] Now the delivery. Foul on the outside corner, two and one."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 79560,
+      "line": 7,
+      "speaker": "WALT",
+      "context": "Full count now. [long_pause] The pitch. Pops up to first base. [long_pause] Firs"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 81520,
+      "line": 7,
+      "speaker": "WALT",
+      "context": "ch. Pops up to first base. [long_pause] First baseman settles under it and he pu"
+    },
+    {
+      "tag": "baseball_crowd_light_applause",
+      "time_ms": 85320,
+      "line": 7,
+      "speaker": "WALT",
+      "context": "under it and he pulls it down. Two away."
+    },
+    {
+      "tag": "baseball_organ_short_3",
+      "time_ms": 89040,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "The Millers send up their pitcher to hit"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 99760,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "h. Ball one. [long_pause] He comes set. Called strike one. [long_pause] Now the"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 106080,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "all two. [long_pause] The pitcher nods. Strike two \u2014 two and two. [long_pause] H"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 110080,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "nd two. [long_pause] Here's the payoff. Line drive into center field, and it's t"
+    },
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 117640,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "ith a liner to center. One on, two down."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 135440,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "all one. [long_pause] Now the delivery. Foul out of play down the line. [long_pa"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 141360,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "e] He steps off and digs in. The pitch. Another foul. [long_pause] The pitcher r"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 149680,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "wo. [long_pause] The set and the pitch. Foul back off the screen. Still two and"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 156880,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "settles. Now the windup and the pitch. Ground ball back up the middle to the pi"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 161200,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "cher. He scoops it and throws to first. In time. And that retires the side."
+    },
+    {
+      "tag": "baseball_crowd_light_applause",
+      "time_ms": 163840,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "rst. In time. And that retires the side."
+    },
+    {
+      "tag": "baseball_organ_short_4",
+      "time_ms": 188960,
+      "line": 19,
+      "speaker": "WALT",
+      "context": "'s half of the seventh in just a moment."
+    }
+  ]
+}

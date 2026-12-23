@@ -1,0 +1,132 @@
+{
+  "audio": "broadcast_0.mp3",
+  "duration_ms": 208400,
+  "cues": [
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 25200,
+      "line": 1,
+      "speaker": "WALT",
+      "context": "an comes set. [PAUSE] Here's the pitch. Outside, ball one."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 31440,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "thy back in the box. McMillan delivers. A line drive into center field. [PAUSE]"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 51360,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "over, then comes set. Here\u2019s the pitch. Ball one. [PAUSE] McMillan throws over t"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 59760,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "man gets back each time. Now the pitch. Novak lays it down along the third-base"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 87200,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "ecks the runner at second with a throw. Coleman is back safely. McMillan deliver"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 91600,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "s back safely. McMillan delivers again. Foul. Nothing and two. [PAUSE] Here\u2019s th"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 96000,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "hing and two. [PAUSE] Here\u2019s the pitch. Donnelly swings through it, and that\u2019s s"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 108960,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "McMillan comes set. [PAUSE] The pitch. Called strike one. He\u2019s ready again. [PA"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 117040,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "rough for strike two. Kessler stays in. Fouled away. Still nothing and two. McMi"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 122080,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "ill nothing and two. McMillan delivers. A ball outside, one and two. [PAUSE] He"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 131200,
+      "line": 13,
+      "speaker": "WALT",
+      "context": "rd second, then fires to the shortstop. Smith applies the tag, and Coleman is ou"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 142400,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "McMillan delivers. Ball one. One and two to Kessler. [PAUSE"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 147440,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "two to Kessler. [PAUSE] The next pitch. A ground ball through the hole between s"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 177760,
+      "line": 19,
+      "speaker": "WALT",
+      "context": "rks from the stretch. Here\u2019s the pitch. Ball one. [PAUSE] Halvorsen steps out br"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 186800,
+      "line": 19,
+      "speaker": "WALT",
+      "context": "ck in. McMillan comes set and delivers. A deep fly ball to left. Hennessey goes"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 193840,
+      "line": 19,
+      "speaker": "WALT",
+      "context": "les underneath it, and makes the catch. That retires the side."
+    },
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 200400,
+      "line": 21,
+      "speaker": "WALT",
+      "context": ", no errors, and one man left at third. The Millers come away empty after puttin"
+    },
+    {
+      "tag": "baseball_organ_short_2",
+      "time_ms": 208560,
+      "line": 21,
+      "speaker": "WALT",
+      "context": "Wayne are still scoreless. [LONG_PAUSE]"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+
+{
+  "team_id": "CRM",
+  "name": "Cedar Rapids Millers",
+  "short_name": "Millers",
+  "city": "Cedar Rapids",
+  "state": "Iowa",
+  "default_batting_order": [
+    {"order": 1, "name": "Eddie McCarthy", "position": "SS"},
+    {"order": 2, "name": "Louie Novak", "position": "2B"},
+    {"order": 3, "name": "Frank Donnelly", "nickname": "Red", "position": "CF"},
+    {"order": 4, "name": "Walter Kessler", "nickname": "Walt", "position": "1B"},
+    {"order": 5, "name": "George Halvorsen", "position": "RF"},
+    {"order": 6, "name": "Tommy Brennan", "position": "LF"},
+    {"order": 7, "name": "Charlie Wexler", "position": "3B"},
+    {"order": 8, "name": "Roy Pritchard", "position": "C"},
+    {"order": 9, "name": null, "position": "P"}
+  ],
+  "starting_pitchers": [
+    {"name": "Bill Hanrahan"},
+    {"name": "Stanley Kowalski"},
+    {"name": "Hank Mercer"},
+    {"name": "Raymond Callahan", "nickname": "Rex"},
+    {"name": "Johnny Voss"}
+  ],
+  "relief_pitchers": [
+    {"name": "Artie Sullivan"},
+    {"name": "Pete Madsen"},
+    {"name": "Frankie Bell"},
+    {"name": "Earl Whitcomb"},
+    {"name": "Milo Jensen"},
+    {"name": "Gus DeMarco"},
+    {"name": "Harold Foster", "nickname": "Hal"},
+    {"name": "Vic Rinaldi"}
+  ],
+  "reserve_players": [
+    {"name": "Mickey O'Brien", "position": "C"},
+    {"name": "Carl Zimmerman", "position": "IF"},
+    {"name": "Benny Russo", "position": "OF"},
+    {"name": "Jimmy Doyle", "position": "UTIL"}
+  ],
+  "home_ballpark": null,
+  "radio_station": null
+}

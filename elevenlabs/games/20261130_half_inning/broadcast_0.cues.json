@@ -1,0 +1,244 @@
+{
+  "audio": "broadcast_0.mp3",
+  "duration_ms": 344720,
+  "cues": [
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 7520,
+      "line": 1,
+      "speaker": "WALT",
+      "context": "ort Wayne by a score of one to nothing. [PAUSE] Melvin Schultz on the mound for"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 26400,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "rn. Here's the windup and the delivery. Wexler swings and misses. Strike one. [P"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 33360,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "k on the rubber. Here's the next pitch. Swing and a miss again. Nothing and two."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 44640,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "his sign. [PAUSE] Here's the delivery. A high foul ball over toward third base."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 52480,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "foul territory. [PAUSE] He's got room. Makes the catch. One man away here in th"
+    },
+    {
+      "tag": "baseball_crowd_light_applause",
+      "time_ms": 53760,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "[PAUSE] He's got room. Makes the catch. One man away here in the seventh."
+    },
+    {
+      "tag": "baseball_organ_short_2",
+      "time_ms": 59840,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "ar Rapids catcher, coming to the plate. Pritchard takes a couple of practice swi"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 69360,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "rom Van Horn. The windup and the pitch. Called strike on the outside corner."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 75760,
+      "line": 13,
+      "speaker": "WALT",
+      "context": "back into the box. Here's the next one. A little low. One ball and one strike. ["
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 81200,
+      "line": 13,
+      "speaker": "WALT",
+      "context": "d one strike. [PAUSE] Schultz delivers. Pritchard fouls it back into the screen."
+    },
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 91360,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "z rubbing it up out there on the mound. Pritchard waiting patiently in the batte"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 104560,
+      "line": 19,
+      "speaker": "WALT",
+      "context": "Here's the one-two pitch. Outside. Two balls and two strikes. [PAU"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 111520,
+      "line": 19,
+      "speaker": "WALT",
+      "context": "tz looks in again. Here's the delivery. High. Ball three. Full count on Pritchar"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 125360,
+      "line": 23,
+      "speaker": "WALT",
+      "context": "rd. [PAUSE] Schultz winds and delivers. A little pop fly on the right side of th"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 134400,
+      "line": 23,
+      "speaker": "WALT",
+      "context": "rom first. [PAUSE] Barlow calls for it. And he's got it. Two men away."
+    },
+    {
+      "tag": "baseball_crowd_light_applause",
+      "time_ms": 135840,
+      "line": 23,
+      "speaker": "WALT",
+      "context": "] Barlow calls for it. And he's got it. Two men away."
+    },
+    {
+      "tag": "baseball_organ_short_4",
+      "time_ms": 140960,
+      "line": 25,
+      "speaker": "WALT",
+      "context": "ill Hanrahan, the Cedar Rapids pitcher. Hanrahan picks up his bat and makes his"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 159680,
+      "line": 29,
+      "speaker": "WALT",
+      "context": "looks in at Van Horn. Here's the pitch. Outside for ball one. [PAUSE] Schultz re"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 165760,
+      "line": 29,
+      "speaker": "WALT",
+      "context": "USE] Schultz ready again. The delivery. Called strike. One ball and one strike."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 174960,
+      "line": 31,
+      "speaker": "WALT",
+      "context": "e coach. [PAUSE] Here's the next pitch. Low and inside. Two and one. [PAUSE] Sch"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 180800,
+      "line": 31,
+      "speaker": "WALT",
+      "context": "ne. [PAUSE] Schultz winds and delivers. Fastball over the plate for a called str"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 191440,
+      "line": 33,
+      "speaker": "WALT",
+      "context": "has his sign. [PAUSE] Here's the pitch. [EXCITED] A line drive into center field"
+    },
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 202000,
+      "line": 33,
+      "speaker": "WALT",
+      "context": "makes the turn at first and holds there."
+    },
+    {
+      "tag": "baseball_organ_short_1",
+      "time_ms": 217680,
+      "line": 37,
+      "speaker": "WALT",
+      "context": "illers' shortstop, coming to the plate. Barlow holding Hanrahan close over at fi"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 227600,
+      "line": 39,
+      "speaker": "WALT",
+      "context": "at Hanrahan. [PAUSE] Here's the pitch. Low. Ball one. McCarthy digs in. Schultz"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 234480,
+      "line": 39,
+      "speaker": "WALT",
+      "context": "chultz comes set. [PAUSE] The delivery. Fouled back. One ball and one strike."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 245760,
+      "line": 41,
+      "speaker": "WALT",
+      "context": "w he's ready. Here's the one-one pitch. Foul ball down the third-base line. One"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 262320,
+      "line": 45,
+      "speaker": "WALT",
+      "context": "comes set. [PAUSE] Here's the delivery. Outside. Two balls and two strikes. [LON"
+    },
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 269480,
+      "line": 45,
+      "speaker": "WALT",
+      "context": "-nothing ballgame here at Foundry Park. Cedar Rapids with a man aboard and two a"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 278640,
+      "line": 47,
+      "speaker": "WALT",
+      "context": "n. Comes set. [PAUSE] Here's the pitch. McCarthy fouls another one away. Count r"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 298800,
+      "line": 51,
+      "speaker": "WALT",
+      "context": "comes set. [PAUSE] Here's the delivery. Ground ball right back to Schultz. He's"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 304240,
+      "line": 51,
+      "speaker": "WALT",
+      "context": "rns and throws over to Barlow at first. In time. And that retires the side."
+    },
+    {
+      "tag": "baseball_crowd_light_applause",
+      "time_ms": 307280,
+      "line": 51,
+      "speaker": "WALT",
+      "context": "rst. In time. And that retires the side."
+    },
+    {
+      "tag": "baseball_organ_short_5",
+      "time_ms": 344720,
+      "line": 57,
+      "speaker": "WALT",
+      "context": "FWA, thirteen-twenty on your radio dial."
+    }
+  ]
+}

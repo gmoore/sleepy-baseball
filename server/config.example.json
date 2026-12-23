@@ -1,0 +1,9 @@
+{
+  "bucket": "sleepy-baseball-episodes",
+  "cloudfront_domain": "d1234abcd.cloudfront.net",
+  "distribution_id": "E1234567890ABC",
+  "aws_profile": "sleepy-baseball",
+  "aws_region": "us-east-1",
+  "release_time": "16:00",
+  "release_timezone": "America/New_York"
+}
