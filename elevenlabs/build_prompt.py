@@ -2,21 +2,19 @@
 """Build a script-generation prompt for one half-inning.
 
 Usage:
-    python build_prompt.py --directory GAME_DIR --inning CSV --batting TEAM.json --defense TEAM.json \
-                           [--state game_state.json]
+    python build_prompt.py --directory GAME_DIR --inning CSV --batting TEAM.json --defense TEAM.json
 
-Takes script_generation_prompt.md (next to this script), fills in three sections, and writes the
+Takes script_generation_prompt.md (next to this script), fills in two sections, and writes the
 result into GAME_DIR:
 
   * "## 21. TEAM DEFINITIONS" receives the batting and defensive team definitions rendered
     as markdown from the JSON files in teams/.
-  * "## 22. CURRENT GAME STATE" receives the game state JSON given by --state, pretty-printed
-    inside a ```json fence. If --state is omitted the section is left empty with a warning.
-  * "## 23. PLAY BY PLAY CSV" receives the contents of the half-inning CSV, with every value
-    in the @Bat column replaced by the batting team's team_id.
+  * "## 22. PLAY BY PLAY CSV" receives the contents of the half-inning CSV verbatim. The CSV
+    should already be translated by translate_inning.py; a warning is printed if the @Bat
+    column does not match the batting team's team_id.
 
-The output file is named after the CSV: half_inning.csv -> half_inning_prompt.md.
-Use --output to choose a different name.
+The output file is named after the CSV, minus a "_translated" suffix:
+half_inning_translated.csv -> half_inning_prompt.md. Use --output to choose a different name.
 """
 
 import argparse
@@ -32,8 +30,7 @@ DEFAULT_TEMPLATE = SCRIPT_DIR / "script_generation_prompt.md"
 TEAMS_DIR = SCRIPT_DIR / "teams"
 
 TEAM_HEADING = "## 21. TEAM DEFINITIONS"
-STATE_HEADING = "## 22. CURRENT GAME STATE"
-CSV_HEADING = "## 23. PLAY BY PLAY CSV"
+CSV_HEADING = "## 22. PLAY BY PLAY CSV"
 AT_BAT_COLUMN = "@Bat"
 
 
@@ -171,28 +168,16 @@ def render_team(team, role):
 
 # --------------------------------------------------------------------------- csv
 
-def rewrite_at_bat(csv_text, team_id):
-    """Return csv_text with every @Bat value replaced by team_id, plus the number of rows changed."""
+def check_at_bat(csv_text, team_id):
+    """Return the set of @Bat values that differ from team_id (empty if the CSV is translated)."""
     rows = list(csv.reader(io.StringIO(csv_text)))
     if not rows:
-        return csv_text, 0
-    header = [h.strip() for h in rows[0]]
-    try:
-        col = next(i for i, h in enumerate(header) if h.lower() == AT_BAT_COLUMN.lower())
-    except StopIteration:
-        print(f"warning: no {AT_BAT_COLUMN} column found in CSV header; injecting unchanged", file=sys.stderr)
-        return csv_text, 0
-
-    changed = 0
-    for row in rows[1:]:
-        if len(row) > col and row[col].strip() != team_id:
-            row[col] = team_id
-            changed += 1
-
-    buf = io.StringIO()
-    writer = csv.writer(buf, lineterminator="\n")
-    writer.writerows(rows)
-    return buf.getvalue(), changed
+        return set()
+    header = [h.strip().lower() for h in rows[0]]
+    if AT_BAT_COLUMN.lower() not in header:
+        return set()
+    col = header.index(AT_BAT_COLUMN.lower())
+    return {row[col].strip() for row in rows[1:] if len(row) > col and row[col].strip() != team_id}
 
 
 # --------------------------------------------------------------------------- template
@@ -228,7 +213,6 @@ def main(argv=None):
     ap.add_argument("--inning", required=True, help="half-inning CSV file")
     ap.add_argument("--batting", required=True, help="batting team JSON (name in teams/ or a path)")
     ap.add_argument("--defense", required=True, help="defensive team JSON (name in teams/ or a path)")
-    ap.add_argument("--state", type=Path, help="game state JSON to inject into section 22 (optional)")
     ap.add_argument("--template", default=DEFAULT_TEMPLATE, type=Path,
                     help="prompt template (default: script_generation_prompt.md next to this script)")
     ap.add_argument("--output", help="output file name (default: <csv stem>_prompt.md in --directory)")
@@ -242,8 +226,6 @@ def main(argv=None):
         ap.error(f"inning CSV not found: {inning_path}")
     if not args.template.is_file():
         ap.error(f"template not found: {args.template}")
-    if args.state is not None and not args.state.is_file():
-        ap.error(f"game state file not found: {args.state}")
     try:
         batting_path = resolve_team(args.batting)
         defense_path = resolve_team(args.defense)
@@ -258,39 +240,30 @@ def main(argv=None):
     if team_id == defense.get("team_id"):
         ap.error("batting and defense are the same team")
 
-    state_md = None
-    if args.state is not None:
-        try:
-            state = json.loads(args.state.read_text(encoding="utf-8"))
-        except json.JSONDecodeError as e:
-            ap.error(f"{args.state} is not valid JSON: {e}")
-        state_md = "```json\n" + json.dumps(state, indent=2, ensure_ascii=False) + "\n```"
-    else:
-        print("warning: no --state given; section 22 (CURRENT GAME STATE) left empty", file=sys.stderr)
-
     template = args.template.read_text(encoding="utf-8")
 
     team_md = render_team(batting, "Batting") + "\n" + render_team(defense, "Defense")
-    csv_text, changed = rewrite_at_bat(inning_path.read_text(encoding="utf-8"), team_id)
+    csv_text = inning_path.read_text(encoding="utf-8")
+    foreign = check_at_bat(csv_text, team_id)
+    if foreign:
+        print(f"warning: {AT_BAT_COLUMN} contains {', '.join(sorted(foreign))} rather than {team_id}; "
+              f"did you run translate_inning.py first?", file=sys.stderr)
 
     try:
         result = inject_section(template, TEAM_HEADING, team_md)
-        if state_md is not None:
-            result = inject_section(result, STATE_HEADING, state_md)
         result = inject_section(result, CSV_HEADING, csv_text)
     except ValueError as e:
         ap.error(str(e))
 
-    out_name = args.output or f"{inning_path.stem}_prompt.md"
+    stem = re.sub(r"_translated$", "", inning_path.stem)
+    out_name = args.output or f"{stem}_prompt.md"
     out_path = game_dir / out_name
     out_path.write_text(result, encoding="utf-8")
 
-    row_count = max(0, csv_text.count("\n") - 1)
+    row_count = max(0, len(csv_text.strip().splitlines()) - 1)
     print(f"Batting: {batting.get('name')} ({team_id})  from {batting_path.name}")
     print(f"Defense: {defense.get('name')} ({defense.get('team_id')})  from {defense_path.name}")
-    if args.state is not None:
-        print(f"State:   {args.state}")
-    print(f"CSV:     {inning_path} ({row_count} rows, {AT_BAT_COLUMN} rewritten on {changed})")
+    print(f"CSV:     {inning_path} ({row_count} rows)")
     print(f"Wrote {out_path} ({out_path.stat().st_size:,} bytes)")
     return 0
 

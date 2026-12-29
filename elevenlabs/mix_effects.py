@@ -12,7 +12,7 @@ Options:
                          (default: the effects/ directory next to this script)
     --gain DB            Gain applied to every effect, in dB (default: -3)
     --tag-gain TAG=DB    Per-tag gain override, repeatable (e.g. --tag-gain baseball_crowd_cheer=-8)
-    --offset-ms MS       Shift every cue by this many ms; negative plays effects earlier (default: 0)
+    --offset-ms MS       Shift every cue by this many ms; negative plays effects earlier (default: -600)
     --bed FILE[=DB]      Ambient bed (crowd murmur, wind, PA hum) looped under each track.
                          Repeatable; each bed is looped and layered independently. An
                          optional =DB sets that bed's gain, otherwise --bed-gain applies.
@@ -41,7 +41,7 @@ def parse_args(argv):
         "effects": DEFAULT_EFFECTS_DIR,
         "gain": -3.0,
         "tag_gain": {},
-        "offset_ms": 0,
+        "offset_ms": -600,
         "beds": [],          # list of (path, gain_or_None)
         "bed_gain": -20.0,
         "fade_ms": 400,
