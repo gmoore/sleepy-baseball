@@ -704,6 +704,66 @@ Adapt the broadcast to the game situation.
 
 Use relaxed delivery, natural pauses, matter-of-fact descriptions, occasional color commentary, and subdued crowd reactions.
 
+### Examples
+
+These are example transcripts of actual baseball broadcasts in the 1960's. These are guidelines, not meant to be taken literally. Use them to guide the pace and the fluid monent-to-moment flow of professional broadcasters.
+
+Each example is enclosed in an `<example>` tag with a `type` which indicates a general description of what happened in the example.
+
+Within an example, linebreaks indicate long pauses by the broadcaster.
+
+These are by no means exhaustive and are not meant to be followed verbatim. They are examples of how humans caled baseball games in the 1960s.
+
+<example type="walk">
+	For Elio Chacone this will be his second time up in the game he took a call third strike facing the veteran right-hander Cal McClish in the first inning
+
+	nobody on nobody out top half of the third the wind-up pitched by McClish a knee-high strike by the right-hander
+
+	a bit low one ball one strike to Elio Chacone. Cal enjoyed his top success pitching for Al Lopez to Cleveland
+
+	Chacone lays off of the pitch, two balls and one strike 
+
+	Chacone taking for a strike two and two Rod Connelly on Deck batter and then Charlie Neal 
+
+	the pitch thrown by Cal McClish outside in high ball three four count now three and two
+
+	beautiful day for a ball game this sky has broke clear early this morning after the full day and night of rain
+
+	Pitch is high again, so there is the third walk given up by Cal McClish. Chacone to first and Rod Connelly coming to the PLACEMENT
+</example>
+
+<example type="strikeout">
+	he walked him on three and two and that brings up Frank Thomas, Frank put a grounder down to Third and was thrown out by Demeter earlier in the game
+
+	now McClish off the stretch, smothered in the dirt bike way down Ripple one ball and no strikes
+
+	He smothered that one like you try to smother a fly on a kitchen table
+
+	Ralph says it's like trying to pick up a grasshopper on the ground
+
+	now the pitch on the way breaking ball
+
+	Thomas held up in time two balls and no strikes
+
+	No Score, Tom Nealon on third Charlie Nealon on first two men down as Cal McClish takes his sign 
+
+	now the pitch on the way 
+
+	Thomas swing and a miss went after it a swing on a breaking ball on 3-0 Thomas tried to get it but couldn't
+
+	so three balls and one strike
+
+	Charlie Nealon starts walking off to grab his lead off first
+
+	here's the three one pitch, Smashed It foul just outside the bag at third and we have a full count three 
+
+	last night's game rained out this is now an 11 game Road Trip for the Mets they get back home on June 
+
+	here's the pitch, swing and a miss struck him out
+
+	fine job by Cal McClish he was behind on Frank Thomas 3-0 and came back to strike him out
+</example>
+
 ### Close games
 
 Pay slightly greater attention to the count, baserunners, pitching strategy, and importance of defensive outs.

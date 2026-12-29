@@ -191,8 +191,27 @@ def is_up_to_date(script_path):
     return audio.stat().st_mtime >= src_mtime and cues.stat().st_mtime >= src_mtime
 
 
+class AuthError(Exception):
+    """Raised when ElevenLabs rejects the API key; no point trying further files."""
+
+
+def describe_api_error(err):
+    """Turn an elevenlabs ApiError into a short human-readable line."""
+    detail = err.body.get("detail") if isinstance(err.body, dict) else None
+    if isinstance(detail, dict):
+        message = detail.get("message") or detail.get("status") or str(detail)
+    elif detail:
+        message = str(detail)
+    else:
+        message = str(err.body) if err.body else "no details"
+    return f"ElevenLabs API error {err.status_code}: {message}"
+
+
 def process_script(client, input_path, dry_run):
-    """Generate audio + cue sheet for one broadcast_N.txt. Returns True on success."""
+    """Generate audio + cue sheet for one broadcast_N.txt. Returns True on success.
+
+    Raises AuthError if the API key is rejected.
+    """
     output_path, cues_path = outputs_for(input_path)
 
     lines = parse_script(input_path)
@@ -216,16 +235,29 @@ def process_script(client, input_path, dry_run):
         return True
 
     from elevenlabs import DialogueInput
+    from elevenlabs.core.api_error import ApiError
     from pydub import AudioSegment
 
     final_audio = AudioSegment.empty()
     cues = []
     for i, batch in enumerate(batches, start=1):
         print(f"  Generating request {i}/{len(batches)} ({len(batch)} lines)...")
-        response = client.text_to_dialogue.convert_with_timestamps(
-            model_id=MODEL_ID,
-            inputs=[DialogueInput(text=line.text, voice_id=VOICES[line.speaker]) for line in batch],
-        )
+        try:
+            response = client.text_to_dialogue.convert_with_timestamps(
+                model_id=MODEL_ID,
+                inputs=[DialogueInput(text=line.text, voice_id=VOICES[line.speaker]) for line in batch],
+            )
+        except ApiError as err:
+            message = describe_api_error(err)
+            if err.status_code == 401:
+                raise AuthError(message) from None
+            print(f"error: {message}", file=sys.stderr)
+            if err.status_code == 402:
+                print("  Your ElevenLabs plan appears to be out of credits.", file=sys.stderr)
+            elif err.status_code == 429:
+                print("  Rate limited or too many concurrent requests; wait a moment and re-run.", file=sys.stderr)
+            print(f"  {input_path.name} not written; fix the problem and re-run.", file=sys.stderr)
+            return False
         audio_bytes = base64.b64decode(response.audio_base_64)
         segment = AudioSegment.from_file(io.BytesIO(audio_bytes), format="mp3")
         cues.extend(resolve_cues(batch, response, offset_ms=len(final_audio)))
@@ -294,8 +326,14 @@ def main(argv):
 
     failures = 0
     for path in todo:
-        if not process_script(client, path, dry_run):
-            failures += 1
+        try:
+            if not process_script(client, path, dry_run):
+                failures += 1
+        except AuthError as err:
+            print(f"error: {err}", file=sys.stderr)
+            print("  Your ELEVENLABS_API_KEY was rejected. It may have expired or been revoked.", file=sys.stderr)
+            print("  Update it in .env (or the environment) and re-run; nothing was written.", file=sys.stderr)
+            return 1
 
     print(f"Done: {len(todo) - failures} processed, {failures} failed, {len(scripts) - len(todo)} skipped")
     return 1 if failures else 0

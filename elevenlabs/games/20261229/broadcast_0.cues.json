@@ -1,0 +1,125 @@
+{
+  "audio": "broadcast_0.mp3",
+  "duration_ms": 151280,
+  "cues": [
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 9560,
+      "line": 1,
+      "speaker": "WALT",
+      "context": "ob \"Lefty\" McMillan for the Foundrymen. Eddie McCarthy will lead it off for Ceda"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 16400,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "et. Here's the first pitch to McCarthy. Ball one, down low."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 24320,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "ith nobody on. Here's the one-oh pitch. McCarthy lines it into center field for"
+    },
+    {
+      "tag": "baseball_crowd_light_applause",
+      "time_ms": 27360,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "es it into center field for a base hit. A clean single to center, and the Miller"
+    },
+    {
+      "tag": "baseball_organ_short_1",
+      "time_ms": 40240,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "and McCarthy takes his lead off first. McMillan looks over. Here's the pitch to"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 43480,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "looks over. Here's the pitch to Novak. Bunted toward the shortstop and third ba"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 60120,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "now. Here's the first one to Donnelly. Strike one."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 67120,
+      "line": 13,
+      "speaker": "WALT",
+      "context": "vak on first. Here's the next delivery. Fouled away. Nothing and two."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 76320,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "gain. Here's the nothing and two pitch. Swing and a miss, struck him out. One aw"
+    },
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 88800,
+      "line": 19,
+      "speaker": "WALT",
+      "context": "Carthy still at second, Novak at first. McMillan going from the stretch. Here's"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 92320,
+      "line": 19,
+      "speaker": "WALT",
+      "context": "om the stretch. Here's the first pitch. Called strike one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 96240,
+      "line": 21,
+      "speaker": "WALT",
+      "context": "e looks back at second, comes in again. Another strike. Nothing and two to Kessl"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 103360,
+      "line": 23,
+      "speaker": "WALT",
+      "context": "k out of the inning here. He comes set. Low and outside, ball one."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 110960,
+      "line": 25,
+      "speaker": "WALT",
+      "context": ". [LONG_PAUSE] Here comes the next one. Ground ball off the middle, through the"
+    },
+    {
+      "tag": "baseball_crowd_light_applause",
+      "time_ms": 122640,
+      "line": 25,
+      "speaker": "WALT",
+      "context": "riven in the first run of the afternoon."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 136160,
+      "line": 29,
+      "speaker": "WALT",
+      "context": "rks from the stretch. Here's the pitch. High fly ball to left field, deep enough"
+    },
+    {
+      "tag": "baseball_organ_short_4",
+      "time_ms": 151360,
+      "line": 31,
+      "speaker": "WALT",
+      "context": "'ll pause a moment here at Foundry Park."
+    }
+  ]
+}

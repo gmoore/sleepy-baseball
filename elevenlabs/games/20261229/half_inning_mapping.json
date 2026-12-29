@@ -1,0 +1,38 @@
+{
+  "batting_team": "CRM",
+  "defense_team": "FWF",
+  "source_team": {
+    "STL": "CRM"
+  },
+  "batters": {
+    "Vince Coleman": {
+      "slot": 1,
+      "name": "Eddie McCarthy",
+      "position": "SS"
+    },
+    "Ozzie Smith": {
+      "slot": 2,
+      "name": "Louie Novak",
+      "position": "2B"
+    },
+    "Willie McGee": {
+      "slot": 3,
+      "name": "Frank Donnelly",
+      "position": "CF"
+    },
+    "Tom Herr": {
+      "slot": 4,
+      "name": "Walter Kessler",
+      "position": "1B"
+    },
+    "Terry Pendleton": {
+      "slot": 5,
+      "name": "George Halvorsen",
+      "position": "RF"
+    }
+  },
+  "pitchers": {
+    "Ron Darling": "Bob McMillan"
+  },
+  "next_slot": 6
+}
