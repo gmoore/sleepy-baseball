@@ -18,6 +18,10 @@ Options:
                          optional =DB sets that bed's gain, otherwise --bed-gain applies.
     --bed-gain DB        Default gain for beds without their own =DB (default: -20)
     --fade-ms MS         Fade in/out applied to effects longer than 2s and to the bed (default: 400)
+    --radio              Apply a 1940s AM-radio treatment to the finished mix: band-limit to
+                         roughly 300 Hz - 3.8 kHz, midrange presence bump, heavy compression,
+                         mild saturation, mono. Off by default so clean and treated mixes can
+                         be compared. Tweak the chain in RADIO_FILTER_CHAIN.
 
 Each cue's tag maps to a file by name: [baseball_glove_pop] -> effects/baseball_glove_pop.mp3
 (.wav is accepted as a fallback). Missing effects are reported and skipped, so you can mix
@@ -32,6 +36,19 @@ from pathlib import Path
 from pydub import AudioSegment
 
 LONG_EFFECT_MS = 2000
+
+# ffmpeg audio filter chain used by --radio. Applied to the whole mix at export time so the
+# voices, effects, and crowd all sound like they came through the same transmitter.
+RADIO_FILTER_CHAIN = ",".join([
+    "highpass=f=300:poles=2",                              # roll off the lows
+    "acompressor=threshold=-18dB:ratio=6:attack=5:release=80:makeup=2",  # broadcast limiter
+    "asoftclip=type=tanh:threshold=0.8",                   # mild tube-style saturation
+    "equalizer=f=2000:width_type=o:width=1:g=4",           # midrange presence bump
+    "lowpass=f=3800:poles=2",                              # AM bandwidth / small speaker,
+    "lowpass=f=3800:poles=2",                              # doubled for a steeper roll-off
+    "aformat=channel_layouts=mono",
+    "alimiter=limit=0.891:level=false",                    # keep peaks under -1 dBFS
+])
 DEFAULT_EFFECTS_DIR = Path(__file__).resolve().parent / "effects"
 CUES_RE = re.compile(r"^broadcast_(\d+)\.cues\.json$")
 
@@ -45,12 +62,17 @@ def parse_args(argv):
         "beds": [],          # list of (path, gain_or_None)
         "bed_gain": -20.0,
         "fade_ms": 400,
+        "radio": False,
     }
+    flags = {"--radio": "radio"}
     positional = []
     i = 1
     while i < len(argv):
         a = argv[i]
-        if a.startswith("--"):
+        if a in flags:
+            opts[flags[a]] = True
+            i += 1
+        elif a.startswith("--"):
             if i + 1 >= len(argv):
                 print(f"error: {a} needs a value", file=sys.stderr)
                 return None, None
@@ -163,8 +185,12 @@ def mix_one(cues_path, library, beds, opts):
         placed += 1
         print(f"    {t / 1000:8.2f}s  [{tag}]  {gain:+.1f} dB  line {cue.get('line', '?')}")
 
-    mix.export(out_path, format="mp3")
-    print(f"  Wrote {out_path} ({len(mix) / 1000:.1f}s, {placed} effect(s) placed)")
+    if opts["radio"]:
+        mix.export(out_path, format="mp3", parameters=["-af", RADIO_FILTER_CHAIN])
+    else:
+        mix.export(out_path, format="mp3")
+    treatment = ", radio treatment" if opts["radio"] else ""
+    print(f"  Wrote {out_path} ({len(mix) / 1000:.1f}s, {placed} effect(s) placed{treatment})")
     return out_path, placed, missing
 
 

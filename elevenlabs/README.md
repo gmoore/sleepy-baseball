@@ -292,6 +292,7 @@ matter where you run the command from.
 | `--bed FILE[=DB]` | | Ambient clip looped quietly under each segment. Repeatable; `=DB` sets that bed's gain |
 | `--bed-gain DB` | `-20` | Gain for beds that don't specify their own `=DB` |
 | `--fade-ms MS` | `400` | Fade applied to the bed and to effects longer than 2 s |
+| `--radio` | off | Apply a 1940s AM-radio treatment to the finished mix (see below) |
 
 Example with an ambient crowd bed, quieter cheering, and effects nudged slightly early:
 
@@ -314,6 +315,23 @@ python mix_effects.py games/20261129 \
 
 Here the wind bed has no `=DB`, so it uses the `--bed-gain` default. Beds of different
 lengths drift relative to each other as they loop, which helps hide the loop seams.
+
+### Radio treatment
+
+`--radio` runs the finished mix through an ffmpeg filter chain that imitates a period AM
+broadcast heard on a table radio: band-limited to roughly 300 Hz to 3.8 kHz, a 4 dB
+presence bump around 2 kHz, heavy compression, mild saturation, and mono. It is applied
+to the whole mix, voices and effects alike, so everything sounds like it came through the
+same transmitter. Run the same command with and without the flag to compare; the clean
+mix overwrites the treated one and vice versa, so use `--out`-style renaming by copying
+the file if you want to keep both.
+
+```
+python mix_effects.py games/20261222 --radio
+```
+
+The chain lives in `RADIO_FILTER_CHAIN` at the top of `mix_effects.py`. The two cutoff
+frequencies do most of the work; adjust those first.
 
 ## Tips
 
