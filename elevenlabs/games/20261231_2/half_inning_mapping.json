@@ -1,0 +1,38 @@
+{
+  "batting_team": "FWF",
+  "defense_team": "CRM",
+  "source_team": {
+    "DET": "FWF"
+  },
+  "batters": {
+    "Don Wert": {
+      "slot": 1,
+      "name": "Ray Gallagher",
+      "position": "CF"
+    },
+    "Dick McAuliffe": {
+      "slot": 2,
+      "name": "Alfred Becker",
+      "position": "SS"
+    },
+    "Phil Regan": {
+      "slot": 3,
+      "name": "Joe DiMarco",
+      "position": "RF"
+    },
+    "Jake Wood": {
+      "slot": 4,
+      "name": "Stanley Barlow",
+      "position": "1B"
+    },
+    "Bill Bruton": {
+      "slot": 5,
+      "name": "Frank Hennessey",
+      "position": "LF"
+    }
+  },
+  "pitchers": {
+    "Chet Nichols": "Bill Hanrahan"
+  },
+  "next_slot": 6
+}

@@ -1,0 +1,183 @@
+{
+  "audio": "broadcast_0.mp3",
+  "duration_ms": 141040,
+  "cues": [
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 12103,
+      "line": 1,
+      "speaker": "WALT",
+      "context": "Ray Gallagher leads off for Fort Wayne. [LONG_PAUSE]"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 16720,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "nrahan gets the sign. Here's the pitch. A sharp single to left field. Gallagher"
+    },
+    {
+      "tag": "baseball_organ_short_1",
+      "time_ms": 23440,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "And that brings up Alfred Becker. Gallagher down at first, and Hanrahan wo"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 28800,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "now. [LONG_PAUSE] Here's the delivery. That one's driven to center field, and i"
+    },
+    {
+      "tag": "baseball_organ_short_3",
+      "time_ms": 55120,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "w, with Becker on third and nobody out. Hanrahan still working out of the stretc"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 58800,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "of the stretch. [LONG_PAUSE] The pitch. High fly ball to center field, shallow e"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 64400,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "play. McCarthy comes in underneath it. Becker tags and scores without any troub"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 84080,
+      "line": 13,
+      "speaker": "WALT",
+      "context": "y again. [LONG_PAUSE] Here's the pitch. A single into left field. Barlow is aboa"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 95760,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "himself. [LONG_PAUSE] The first pitch. Strike one. Barlow takes a short lead ov"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 103120,
+      "line": 17,
+      "speaker": "WALT",
+      "context": "comes back. [LONG_PAUSE] The next one. Another strike. No balls and two strikes"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 118920,
+      "line": 21,
+      "speaker": "WALT",
+      "context": "he bag. [LONG_PAUSE] Hanrahan delivers. Strike three, and Hennessey is down on s"
+    },
+    {
+      "tag": "baseball_crowd_light_applause",
+      "time_ms": 125360,
+      "line": 23,
+      "speaker": "WALT",
+      "context": "that retires the side here in the fifth."
+    },
+    {
+      "tag": "baseball_organ_short_5",
+      "time_ms": 141040,
+      "line": 27,
+      "speaker": "WALT",
+      "context": "oundrymen lead the Millers three to one."
+    }
+  ],
+  "lines": [
+    {
+      "line": 1,
+      "speaker": "WALT",
+      "start_ms": 0,
+      "end_ms": 12149
+    },
+    {
+      "line": 3,
+      "speaker": "WALT",
+      "start_ms": 12149,
+      "end_ms": 21227
+    },
+    {
+      "line": 5,
+      "speaker": "WALT",
+      "start_ms": 21227,
+      "end_ms": 43680
+    },
+    {
+      "line": 7,
+      "speaker": "FRITZ",
+      "start_ms": 43680,
+      "end_ms": 50640
+    },
+    {
+      "line": 9,
+      "speaker": "WALT",
+      "start_ms": 50640,
+      "end_ms": 71400
+    },
+    {
+      "line": 11,
+      "speaker": "FRITZ",
+      "start_ms": 71400,
+      "end_ms": 77560
+    },
+    {
+      "line": 13,
+      "speaker": "WALT",
+      "start_ms": 77560,
+      "end_ms": 88760
+    },
+    {
+      "line": 15,
+      "speaker": "WALT",
+      "start_ms": 88760,
+      "end_ms": 99560
+    },
+    {
+      "line": 17,
+      "speaker": "WALT",
+      "start_ms": 99560,
+      "end_ms": 106760
+    },
+    {
+      "line": 19,
+      "speaker": "FRITZ",
+      "start_ms": 106760,
+      "end_ms": 112160
+    },
+    {
+      "line": 21,
+      "speaker": "WALT",
+      "start_ms": 112160,
+      "end_ms": 122853
+    },
+    {
+      "line": 23,
+      "speaker": "WALT",
+      "start_ms": 122853,
+      "end_ms": 125360
+    },
+    {
+      "line": 25,
+      "speaker": "FRITZ",
+      "start_ms": 125360,
+      "end_ms": 132640
+    },
+    {
+      "line": 27,
+      "speaker": "WALT",
+      "start_ms": 132640,
+      "end_ms": 141040
+    }
+  ]
+}
