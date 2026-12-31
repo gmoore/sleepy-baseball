@@ -1,0 +1,267 @@
+{
+  "audio": "broadcast_0.mp3",
+  "duration_ms": 182160,
+  "cues": [
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 9920,
+      "line": 1,
+      "speaker": "WALT",
+      "context": ", seven fifty-eight on your radio dial. [LONG_PAUSE] We go to the bottom of the"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 26240,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "sign. Here's the first one to McCarthy. A line drive to center field. Gallagher"
+    },
+    {
+      "tag": "baseball_organ_short_1",
+      "time_ms": 33440,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "Louie Novak coming up now. McCarthy take"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 42000,
+      "line": 7,
+      "speaker": "WALT",
+      "context": "Here's the pitch to Novak. Bunted toward the shortstop side. The th"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 65200,
+      "line": 11,
+      "speaker": "WALT",
+      "context": "etch now. Here's the pitch to Donnelly. Strike one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 68000,
+      "line": 13,
+      "speaker": "WALT",
+      "context": "He comes right back. Another strike. Nothing and two to Donne"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 73360,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "McMillan delivers again. Swing and a miss, strike three. One away"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 84160,
+      "line": 17,
+      "speaker": "WALT",
+      "context": "first. McMillan works from the stretch. Outside, ball one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 88480,
+      "line": 19,
+      "speaker": "WALT",
+      "context": "Here's the one-one delivery. Strike two."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 91760,
+      "line": 21,
+      "speaker": "WALT",
+      "context": "McMillan holds the runners. Another strike. No balls and two strikes"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 102080,
+      "line": 23,
+      "speaker": "WALT",
+      "context": "r breaks back in safely. Now the pitch. McCarthy is picked off second base, the"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 119040,
+      "line": 27,
+      "speaker": "WALT",
+      "context": "h one on and two out. Here's the pitch. Ball one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 122160,
+      "line": 29,
+      "speaker": "WALT",
+      "context": "McMillan sets again. Strike one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 124920,
+      "line": 31,
+      "speaker": "WALT",
+      "context": "Now the next one. Ball two. One and one to Kessler."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 130000,
+      "line": 33,
+      "speaker": "WALT",
+      "context": "He winds and delivers. Strike two."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 135360,
+      "line": 35,
+      "speaker": "WALT",
+      "context": "has him down one and two. He comes set. A ground ball through the shortstop-thir"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 154880,
+      "line": 37,
+      "speaker": "WALT",
+      "context": "McMillan ready again. Here's the pitch. Deep fly ball to left field. Hennessey i"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 159280,
+      "line": 37,
+      "speaker": "WALT",
+      "context": "field. Hennessey is back a few steps... makes the catch near the warning track,"
+    },
+    {
+      "tag": "baseball_organ_short_3",
+      "time_ms": 182320,
+      "line": 41,
+      "speaker": "WALT",
+      "context": "g, Cedar Rapids leads it one to nothing."
+    }
+  ],
+  "lines": [
+    {
+      "line": 1,
+      "speaker": "WALT",
+      "start_ms": 0,
+      "end_ms": 21120
+    },
+    {
+      "line": 3,
+      "speaker": "WALT",
+      "start_ms": 21120,
+      "end_ms": 33440
+    },
+    {
+      "line": 5,
+      "speaker": "WALT",
+      "start_ms": 33440,
+      "end_ms": 39680
+    },
+    {
+      "line": 7,
+      "speaker": "WALT",
+      "start_ms": 39680,
+      "end_ms": 51200
+    },
+    {
+      "line": 9,
+      "speaker": "FRITZ",
+      "start_ms": 51200,
+      "end_ms": 56240
+    },
+    {
+      "line": 11,
+      "speaker": "WALT",
+      "start_ms": 56240,
+      "end_ms": 66240
+    },
+    {
+      "line": 13,
+      "speaker": "WALT",
+      "start_ms": 66240,
+      "end_ms": 71360
+    },
+    {
+      "line": 15,
+      "speaker": "WALT",
+      "start_ms": 71360,
+      "end_ms": 76960
+    },
+    {
+      "line": 17,
+      "speaker": "WALT",
+      "start_ms": 76960,
+      "end_ms": 85840
+    },
+    {
+      "line": 19,
+      "speaker": "WALT",
+      "start_ms": 85840,
+      "end_ms": 89760
+    },
+    {
+      "line": 21,
+      "speaker": "WALT",
+      "start_ms": 89760,
+      "end_ms": 95280
+    },
+    {
+      "line": 23,
+      "speaker": "WALT",
+      "start_ms": 95280,
+      "end_ms": 110000
+    },
+    {
+      "line": 25,
+      "speaker": "FRITZ",
+      "start_ms": 110000,
+      "end_ms": 114320
+    },
+    {
+      "line": 27,
+      "speaker": "WALT",
+      "start_ms": 114320,
+      "end_ms": 120240
+    },
+    {
+      "line": 29,
+      "speaker": "WALT",
+      "start_ms": 120240,
+      "end_ms": 123520
+    },
+    {
+      "line": 31,
+      "speaker": "WALT",
+      "start_ms": 123520,
+      "end_ms": 127920
+    },
+    {
+      "line": 33,
+      "speaker": "WALT",
+      "start_ms": 127920,
+      "end_ms": 131040
+    },
+    {
+      "line": 35,
+      "speaker": "WALT",
+      "start_ms": 131040,
+      "end_ms": 147360
+    },
+    {
+      "line": 37,
+      "speaker": "WALT",
+      "start_ms": 147360,
+      "end_ms": 163200
+    },
+    {
+      "line": 39,
+      "speaker": "FRITZ",
+      "start_ms": 163200,
+      "end_ms": 172800
+    },
+    {
+      "line": 41,
+      "speaker": "WALT",
+      "start_ms": 172800,
+      "end_ms": 182320
+    }
+  ]
+}

@@ -18,6 +18,14 @@ Options:
                          optional =DB sets that bed's gain, otherwise --bed-gain applies.
     --bed-gain DB        Default gain for beds without their own =DB (default: -20)
     --fade-ms MS         Fade in/out applied to effects longer than 2s and to the bed (default: 400)
+    --pause MIN-MAX      Insert a random pause of MIN to MAX seconds (total silence heard) between
+                         consecutive lines by the same speaker, e.g. --pause 2-5. Back-and-forth
+                         exchanges between speakers are left alone. Effects and the crowd bed are
+                         not paused: cues after a splice shift later so they stay with the action.
+                         Needs the "lines" data written by tts_dialogue.py; older cue sheets
+                         without it are mixed with a warning and no pauses.
+    --pause-seed N       Vary the random pauses. The default is derived from the segment name so
+                         re-mixing gives the same pauses each time.
     --radio              Apply a 1940s AM-radio treatment to the finished mix: band-limit to
                          roughly 300 Hz - 3.8 kHz, midrange presence bump, heavy compression,
                          mild saturation, mono. Off by default so clean and treated mixes can
@@ -29,11 +37,14 @@ before the whole library exists.
 """
 
 import json
+import random
 import re
 import sys
+import zlib
 from pathlib import Path
 
 from pydub import AudioSegment
+from pydub.silence import detect_silence
 
 LONG_EFFECT_MS = 2000
 
@@ -63,6 +74,8 @@ def parse_args(argv):
         "bed_gain": -20.0,
         "fade_ms": 400,
         "radio": False,
+        "pause": None,       # (min_ms, max_ms) or None
+        "pause_seed": 0,
     }
     flags = {"--radio": "radio"}
     positional = []
@@ -97,6 +110,19 @@ def parse_args(argv):
                 opts["bed_gain"] = float(v)
             elif a == "--fade-ms":
                 opts["fade_ms"] = int(v)
+            elif a == "--pause":
+                lo, sep, hi = v.partition("-")
+                try:
+                    lo_s, hi_s = float(lo), float(hi if sep else lo)
+                except ValueError:
+                    print(f"error: --pause expects MIN-MAX seconds, e.g. 2-5 (got {v!r})", file=sys.stderr)
+                    return None, None
+                if lo_s < 0 or hi_s < lo_s:
+                    print(f"error: --pause range must be 0 <= MIN <= MAX (got {v!r})", file=sys.stderr)
+                    return None, None
+                opts["pause"] = (int(lo_s * 1000), int(hi_s * 1000))
+            elif a == "--pause-seed":
+                opts["pause_seed"] = int(v)
             else:
                 print(f"error: unknown option {a}", file=sys.stderr)
                 return None, None
@@ -138,6 +164,88 @@ class EffectLibrary:
         return self.cache[tag]
 
 
+SILENCE_THRESHOLD_DBFS = -45
+SILENCE_SEARCH_BEFORE_MS = 1500
+SILENCE_SEARCH_AFTER_MS = 500
+SILENCE_MIN_RUN_MS = 80
+
+
+def boundary_silence(audio, boundary_ms):
+    """Find the silent run nearest a line boundary. Returns (splice_at_ms, silence_len_ms).
+
+    The voice-segment boundary from ElevenLabs can land a few dozen ms into the next line's
+    first word, with the real gap just before it. Splicing inside that gap avoids cutting a
+    syllable off, and its length is the silence the listener already hears.
+    """
+    lo = max(0, boundary_ms - SILENCE_SEARCH_BEFORE_MS)
+    hi = min(len(audio), boundary_ms + SILENCE_SEARCH_AFTER_MS)
+    runs = detect_silence(audio[lo:hi], min_silence_len=SILENCE_MIN_RUN_MS,
+                          silence_thresh=SILENCE_THRESHOLD_DBFS, seek_step=10)
+    if not runs:
+        return boundary_ms, 0
+    rel = boundary_ms - lo
+
+    def distance(run):
+        s, e = run
+        return 0 if s <= rel <= e else min(abs(rel - s), abs(rel - e))
+
+    s, e = min(runs, key=distance)
+    return lo + (s + e) // 2, e - s
+
+
+def plan_pauses(lines, pause_range, seed, locate=lambda boundary: (boundary, 0)):
+    """Decide where to splice silence.
+
+    Returns [(splice_at_ms, insert_ms, boundary_line, speaker, line_a, line_b)]. A splice is
+    planned between consecutive lines by the same speaker. The random value is the total
+    silence the listener should hear, so the silence already present (from locate) is
+    subtracted. boundary_line is the line number before the pause; cues belonging to later
+    lines are shifted by the pause, cues on or before it are not.
+    """
+    rng = random.Random(seed)
+    lo, hi = pause_range
+    plan = []
+    for a, b in zip(lines, lines[1:]):
+        if a["speaker"] != b["speaker"]:
+            continue
+        target = rng.randint(lo, hi)
+        splice_at, existing = locate(a["end_ms"])
+        insert = max(0, target - existing)
+        if insert > 0:
+            plan.append((splice_at, insert, a["line"], a["speaker"], a["line"], b["line"]))
+    return plan
+
+
+def splice_silence(audio, plan):
+    """Insert silence at each planned point (points are in the original timeline)."""
+    pieces = []
+    cursor = 0
+    for at, insert, *_ in sorted(plan):
+        pieces.append(audio[cursor:at])
+        pieces.append(AudioSegment.silent(duration=insert, frame_rate=audio.frame_rate))
+        cursor = at
+    pieces.append(audio[cursor:])
+    out = pieces[0]
+    for piece in pieces[1:]:
+        out += piece
+    return out
+
+
+def shifted_time(cue, plan):
+    """Map a cue's original time to the spliced timeline.
+
+    A cue shifts past a pause only if it belongs to a line after the pause's boundary line.
+    Cues without a line number fall back to comparing times against the splice point.
+    """
+    t = cue["time_ms"]
+    line = cue.get("line")
+    shift = 0
+    for at, insert, boundary_line, *_ in plan:
+        if (line > boundary_line) if line is not None else (t > at):
+            shift += insert
+    return t + shift
+
+
 def mix_one(cues_path, library, beds, opts):
     """Mix one cue sheet. Returns (output_path, placed_count, {missing_tag: count})."""
     with open(cues_path, "r", encoding="utf-8") as f:
@@ -153,6 +261,24 @@ def mix_one(cues_path, library, beds, opts):
 
     print(f"{cues_path.name}: loading {audio_path.name}...")
     mix = AudioSegment.from_file(audio_path)
+
+    plan = []
+    if opts["pause"]:
+        lines = sheet.get("lines") or []
+        if not lines:
+            print(f"  warning: no line data in {cues_path.name}; regenerate with tts_dialogue.py to "
+                  f"enable pauses. Mixing without pauses.", file=sys.stderr)
+        else:
+            seed = opts["pause_seed"] ^ zlib.crc32(cues_path.name.encode())
+            plan = plan_pauses(lines, opts["pause"], seed, locate=lambda boundary: boundary_silence(mix, boundary))
+            if plan:
+                mix = splice_silence(mix, plan)
+                total = sum(p[1] for p in plan)
+                print(f"  Pauses: {len(plan)} inserted, {total / 1000:.1f}s total (seed {opts['pause_seed']})")
+                for at, insert, _, speaker, la, lb in plan:
+                    print(f"    {at / 1000:8.2f}s  +{insert / 1000:.1f}s  {speaker} lines {la}-{lb}")
+            else:
+                print("  Pauses: no consecutive same-speaker lines, nothing inserted")
     base_len = len(mix)
 
     for name, bed, gain in beds:
@@ -172,7 +298,7 @@ def mix_one(cues_path, library, beds, opts):
             missing[tag] = missing.get(tag, 0) + 1
             continue
 
-        t = max(0, cue["time_ms"] + opts["offset_ms"])
+        t = max(0, shifted_time(cue, plan) + opts["offset_ms"])
         gain = opts["tag_gain"].get(tag, opts["gain"])
         clip = clip + gain
 

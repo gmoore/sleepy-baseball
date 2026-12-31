@@ -447,9 +447,7 @@ WALT:
 
 FRITZ:
 
-Group consecutive Walt dialogue into longer speaking turns rather than creating a separate line for every sentence or pitch.
-
-A typical Walt speaking turn should contain approximately four to five sentences or natural spoken phrases.
+A typical Walt speaking turn should contain approximately one to two sentences of natural spoken phrases.
 
 A speaking turn may cover:
 
@@ -471,11 +469,15 @@ Each speaking turn must occupy one physical line of output.
 
 Example:
 
-WALT: The batter settles back into the box. Here's the next one. [baseball_glove_pop] A little low. One ball and one strike. [PAUSE] The pitcher delivers. [baseball_bat_crack] Fouled back into the screen. One and two.
+WALT: The batter settles back into the box. Here's the next one. [baseball_glove_pop] A little low. One ball and one strike. 
+
+WALT: The pitcher delivers. [baseball_bat_crack] Fouled back into the screen. One and two.
 
 FRITZ: He's doing a good job staying alive up there.
 
-WALT: The catcher gets another baseball from the umpire. [PAUSE] The pitcher rubbing it up out there on the mound. [baseball_crowd_murmur] The batter waiting patiently in the box. [LONG_PAUSE] Now the pitcher is back on the rubber.
+WALT: The catcher gets another baseball from the umpire.
+
+WALT: The pitcher now with the ball, rubbing it up out there on the mound.
 
 ## 11. PACING TAGS
 

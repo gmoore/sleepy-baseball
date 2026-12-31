@@ -120,6 +120,23 @@ def batch_lines(lines, max_chars):
     return batches
 
 
+def line_boundaries(batch, response, offset_ms):
+    """Return one record per line with its speaker and absolute start/end time in the final audio."""
+    segments = {seg.dialogue_input_index: seg for seg in (response.voice_segments or [])}
+    out = []
+    for i, line in enumerate(batch):
+        seg = segments.get(i)
+        if seg is None:
+            continue
+        out.append({
+            "line": line.lineno,
+            "speaker": line.speaker,
+            "start_ms": int(round(offset_ms + seg.start_time_seconds * 1000)),
+            "end_ms": int(round(offset_ms + seg.end_time_seconds * 1000)),
+        })
+    return out
+
+
 def resolve_cues(batch, response, offset_ms):
     """Map each cue in the batch to an absolute time in the final audio.
 
@@ -240,6 +257,7 @@ def process_script(client, input_path, dry_run):
 
     final_audio = AudioSegment.empty()
     cues = []
+    line_records = []
     for i, batch in enumerate(batches, start=1):
         print(f"  Generating request {i}/{len(batches)} ({len(batch)} lines)...")
         try:
@@ -261,6 +279,7 @@ def process_script(client, input_path, dry_run):
         audio_bytes = base64.b64decode(response.audio_base_64)
         segment = AudioSegment.from_file(io.BytesIO(audio_bytes), format="mp3")
         cues.extend(resolve_cues(batch, response, offset_ms=len(final_audio)))
+        line_records.extend(line_boundaries(batch, response, offset_ms=len(final_audio)))
         final_audio += segment
 
     final_audio.export(output_path, format="mp3")
@@ -270,6 +289,7 @@ def process_script(client, input_path, dry_run):
         "audio": output_path.name,
         "duration_ms": len(final_audio),
         "cues": cues,
+        "lines": line_records,
     }
     with open(cues_path, "w", encoding="utf-8") as f:
         json.dump(cue_sheet, f, indent=2)
