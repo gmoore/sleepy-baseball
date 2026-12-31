@@ -1,0 +1,10 @@
+Inn,Score,Out,RoB,Pit(cnt),R/O,@Bat,Batter,Pitcher,wWPA,wWE,Play Description
+t8,2-10,0,---,5(2-2) CBBFS,O,CRM,George Halvorsen,Bob McMillan,0%,0%,Strikeout Swinging
+t8,2-10,1,---,5(2-2) BSFBX,,CRM,Tommy Brennan,Bob McMillan,0%,0%,Single to CF (Fly Ball to LF-CF)
+t8,2-10,1,1--,2(0-1) FX,,CRM,Charlie Wexler,Bob McMillan,0%,0%,Single to LF (Fly Ball to Deep LF); T. Brennan to 3B; C. Wexler to 2B
+t8,2-10,1,-23,2(0-1) SX,RR,CRM,Roy Pritchard,Bob McMillan,0%,1%,Single to CF (Line Drive to Short CF); T. Brennan Scores; C. Wexler Scores; R. Pritchard to 2B
+t8,4-10,1,-2-,5(3-1) CBBBX,O,CRM,Bill Hanrahan,Bob McMillan,0%,0%,Flyball: RF
+t8,4-10,2,-2-,4(2-1) FBBX,R,CRM,Eddie McCarthy,Bob McMillan,1%,1%,Double to CF (Fly Ball to Deep LF-CF); R. Pritchard Scores
+,,,,,,CRM,,,Joe Kearns replaces Bob McMillan pitching,Joe Kearns replaces Bob McMillan pitching,Joe Kearns replaces Bob McMillan pitching
+t8,5-10,2,-2-,2(0-1) .CX,R,CRM,Louie Novak,Joe Kearns,1%,2%,Single to RF (Ground Ball thru 2B-1B); E. McCarthy Scores
+t8,6-10,2,1--,6(3-2) SBBSBX,O,CRM,Frank Donnelly,Joe Kearns,-1%,1%,Groundout: 2B-1B (SS-2B)

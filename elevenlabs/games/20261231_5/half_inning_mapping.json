@@ -1,0 +1,55 @@
+{
+  "batting_team": "CRM",
+  "defense_team": "FWF",
+  "source_team": {
+    "TOR": "CRM"
+  },
+  "batters": {
+    "Kelly Gruber": {
+      "slot": 5,
+      "name": "George Halvorsen",
+      "position": "RF"
+    },
+    "George Bell": {
+      "slot": 6,
+      "name": "Tommy Brennan",
+      "position": "LF"
+    },
+    "Fred McGriff": {
+      "slot": 7,
+      "name": "Charlie Wexler",
+      "position": "3B"
+    },
+    "Lloyd Moseby": {
+      "slot": 8,
+      "name": "Roy Pritchard",
+      "position": "C"
+    },
+    "Ernie Whitt": {
+      "slot": 9,
+      "name": "Bill Hanrahan",
+      "position": "P"
+    },
+    "Rance Mulliniks": {
+      "slot": 1,
+      "name": "Eddie McCarthy",
+      "position": "SS"
+    },
+    "Nelson Liriano": {
+      "slot": 2,
+      "name": "Louie Novak",
+      "position": "2B"
+    },
+    "Junior Félix": {
+      "slot": 3,
+      "name": "Frank Donnelly",
+      "position": "CF"
+    }
+  },
+  "pitchers": {
+    "Bob Stanley": "Bob McMillan",
+    "Rob Murphy": "Joe Kearns"
+  },
+  "next_slot": 4,
+  "baserunning_rows_annotated": 0
+}

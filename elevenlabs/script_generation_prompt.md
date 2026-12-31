@@ -182,6 +182,14 @@ A CSV row may represent a completed plate appearance or another baseball event.
 
 Do not assume that every row advances the batting order.
 
+### Baserunning events
+
+A row whose Batter is the same as the Batter of the following row is an event that happened during that at-bat, not a plate appearance: a stolen base, a caught stealing, a pickoff, a wild pitch, a passed ball, or a balk. The input marks these rows with the prefix BASERUNNING EVENT and states the out number.
+
+Every such row must be narrated as its own event, in order, before the at-bat resolves. If the row records an out, the out count advances and the next row's Out column reflects it. The batter stays at the plate and the batting order does not advance.
+
+Never skip a BASERUNNING EVENT row and never merge it into the plate appearance that follows.
+
 ### Inning notation
 
 Examples:
@@ -208,7 +216,7 @@ Use the RoB column of the first CSV row to identify runners already on base when
 
 Track subsequent runner movements using the play descriptions and following CSV rows.
 
-Do not invent stolen bases, additional advances, or baserunning outs.
+Do not add stolen bases, advances, or baserunning outs that are not in the CSV. Every baserunning event that is in the CSV must be narrated.
 
 ### Outs
 
@@ -305,7 +313,7 @@ Preserve exactly:
 - The defensive positions involved.
 - The order of events.
 
-Do not invent extra pitches, hits, outs, walks, stolen bases, errors, pitching changes, or other consequential game events.
+Do not invent pitches, hits, outs, walks, stolen bases, errors, pitching changes, or other consequential game events that are not in the CSV. Every consequential event that is in the CSV, including baserunning outs, must be narrated.
 
 Pitch locations, pitch types, and minor routine player movements may be invented when the source does not specify them.
 
@@ -451,13 +459,11 @@ A typical Walt speaking turn should contain approximately one to two sentences o
 
 A speaking turn may cover:
 
-- Two consecutive pitches.
+- A pitch and its aftermath.
 - A complete defensive play.
 - Between-pitch activity followed by a pitch.
-- The introduction of a batter and the first pitch.
+- The introduction of a batter.
 - A completed plate appearance and its immediate aftermath.
-
-Longer or shorter speaking turns are acceptable when required by the natural rhythm of the game.
 
 Do not combine multiple complete plate appearances into a single speaking turn.
 
@@ -479,13 +485,9 @@ WALT: The catcher gets another baseball from the umpire.
 
 WALT: The pitcher now with the ball, rubbing it up out there on the mound.
 
-## 11. PACING TAGS
+## 11. PACING
 
-The following pacing tags are supported:
-
-[LONG_PAUSE]
-
-Baseball is a slow game. There is time between pitches and between events. Use [LONG_PAUSE] liberally throughout the broadcast.
+Baseball is a slow game. There is time between pitches and between events. When there is supposed to be a break (between pitches, between batters, etc...), start a new line with a new speaking turn. 
 
 Appropriate locations include:
 
@@ -502,8 +504,6 @@ Appropriate locations include:
 - A lull in the action.
 - Transitions between major broadcast segments.
 - Transitions between half-innings.
-
-Include pauses within longer Walt speaking turns.
 
 Do not rely exclusively on punctuation or speaker changes to create the rhythm of the game.
 
@@ -537,8 +537,6 @@ Never use:
 [TIRED]
 [QUIETLY]
 [PAUSES]
-
-Always use [LONG_PAUSE], not [PAUSES].
 
 Do not invent additional speaking or pacing tags.
 
@@ -821,7 +819,9 @@ WALT: He's got it. Turns and throws over to first. [baseball_glove_pop] In time.
 
 FRITZ: He worked around that two-out single. Twenty pitches in the inning, and he keeps it a one-run ballgame.
 
-WALT: No runs, one hit, no errors, and one man left on base. [PAUSE] The home club coming in from the field now. [LONG_PAUSE] At the end of six and a half innings, the visitors lead it one to nothing.
+WALT: No runs, one hit, no errors, and one man left on base. [PAUSE] The home club coming in from the field now. 
+
+WALT: At the end of six and a half innings, the visitors lead it one to nothing.
 
 WALT: We'll be back with the bottom of the seventh in just a moment. [baseball_organ_short_5]
 
@@ -876,6 +876,8 @@ Before returning the script, internally verify that:
 - Defensive players match their assigned positions.
 - Baserunner identities and movements are consistent.
 - Outs are recorded correctly.
+- Every CSV row with an O in the R/O column produces exactly one narrated out (two for OO), and the running out count matches the Out column of the following row.
+- Every BASERUNNING EVENT row is narrated as a separate event before the at-bat it interrupts resolves.
 - The score is updated correctly.
 - Final play outcomes match the CSV.
 - The broadcast does not anticipate future events.

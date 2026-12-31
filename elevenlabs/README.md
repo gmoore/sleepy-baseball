@@ -138,6 +138,12 @@ What it does:
   to the matching fictional form.
 - A warning is printed for any name-like token left in a play description that was not
   mapped, which usually means a pinch runner or fielder who never appeared as a batter.
+- Baserunning rows are flagged. A row whose batter is the same as the next row's, or
+  whose description is a caught stealing, pickoff, stolen base, wild pitch, passed ball,
+  or balk, gets a `BASERUNNING EVENT` prefix stating the out number and that the at-bat
+  continues. The script LLM was skipping these rows as apparent duplicates of the plate
+  appearance that followed; the prompt template now has matching rules and validation
+  checks for them.
 
 It writes `half_inning_translated.csv` and `half_inning_mapping.json`. The mapping file
 records which real player became which fictional one and the next open lineup slot, so

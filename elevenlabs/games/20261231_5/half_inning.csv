@@ -1,0 +1,10 @@
+Inn,Score,Out,RoB,Pit(cnt),R/O,@Bat,Batter,Pitcher,wWPA,wWE,Play Description
+t8,2-10,0,---,5(2-2) CBBFS,O,TOR,Kelly Gruber,Bob Stanley,0%,0%,Strikeout Swinging
+t8,2-10,1,---,5(2-2) BSFBX,,TOR,George Bell,Bob Stanley,0%,0%,Single to CF (Fly Ball to LF-CF)
+t8,2-10,1,1--,2(0-1) FX,,TOR,Fred McGriff,Bob Stanley,0%,0%,Single to LF (Fly Ball to Deep LF); G. Bell to 3B; F. McGriff to 2B
+t8,2-10,1,-23,2(0-1) SX,RR,TOR,Lloyd Moseby,Bob Stanley,0%,1%,Single to CF (Line Drive to Short CF); G. Bell Scores; F. McGriff Scores; L. Moseby to 2B
+t8,4-10,1,-2-,5(3-1) CBBBX,O,TOR,Ernie Whitt,Bob Stanley,0%,0%,Flyball: RF
+t8,4-10,2,-2-,4(2-1) FBBX,R,TOR,Rance Mulliniks,Bob Stanley,1%,1%,Double to CF (Fly Ball to Deep LF-CF); L. Moseby Scores
+,,,,,,,,,Rob Murphy replaces Bob Stanley pitching,Rob Murphy replaces Bob Stanley pitching,Rob Murphy replaces Bob Stanley pitching
+t8,5-10,2,-2-,2(0-1) .CX,R,TOR,Nelson Liriano,Rob Murphy,1%,2%,Single to RF (Ground Ball thru 2B-1B); R. Mulliniks Scores
+t8,6-10,2,1--,6(3-2) SBBSBX,O,TOR,Junior Félix,Rob Murphy,-1%,1%,Groundout: 2B-1B (SS-2B)

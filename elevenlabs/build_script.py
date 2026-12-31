@@ -20,7 +20,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-DEFAULT_MODEL = "gpt-5.4-mini"
+DEFAULT_MODEL = "gpt-6.2-sol"
 DEFAULT_OUTPUT = "broadcast_0.txt"
 PROMPT_CACHE_KEY = "baseball-broadcast-v1"
 SPEAKER_RE = re.compile(r"^(WALT|FRITZ):")

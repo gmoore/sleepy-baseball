@@ -14,6 +14,10 @@ Rewrites the half-inning CSV so that:
     --pitcher (default: the team's first starting pitcher); any later pitcher takes the next
     relief pitcher in roster order.
   * Abbreviated names inside Play Description ("V. Coleman to 2B") are rewritten to match.
+  * Baserunning rows (caught stealing, pickoffs, wild pitches, and any row whose batter is
+    the same as the next row's) get an explicit "BASERUNNING EVENT" prefix stating the out
+    number and that the at-bat continues, so the script LLM cannot mistake them for
+    duplicates of the plate appearance that follows.
 
 Writes <csv stem>_translated.csv and <csv stem>_mapping.json into GAME_DIR.
 """
@@ -33,6 +37,15 @@ COL_AT_BAT = "@Bat"
 COL_BATTER = "Batter"
 COL_PITCHER = "Pitcher"
 COL_DESC = "Play Description"
+COL_OUT = "Out"
+COL_RO = "R/O"
+
+# Play descriptions that are baserunning events rather than the batter's plate appearance.
+BASERUNNING_RE = re.compile(
+    r"caught stealing|picked off|pickoff|stolen base|steals|wild pitch|passed ball|balk"
+    r"|defensive indifference",
+    re.IGNORECASE,
+)
 
 # "V. Coleman", "J. DeLeón", "D. Van Horn"
 ABBREV_RE = re.compile(r"\b[A-Z]\. [A-Z][\w'’-]+(?: [A-Z][\w'’-]+)?")
@@ -117,6 +130,8 @@ def translate(csv_text, batting, defense, source_team_default=None):
     missing = [n for n, i in cols.items() if i is None]
     if missing:
         raise ValueError(f"CSV is missing column(s): {', '.join(missing)}")
+    col_out = find_col(header, COL_OUT)
+    col_ro = find_col(header, COL_RO)
 
     batters = {}    # source full name -> {"slot", "name", "position"}
     pitchers = {}   # source full name -> fictional name
@@ -166,6 +181,34 @@ def translate(csv_text, batting, defense, source_team_default=None):
         for m in ABBREV_RE.finditer(known_pattern.sub("", desc) if known_pattern else desc):
             warnings.append(f"line {lineno}: unmapped name {m.group(0)!r} in play description")
 
+    # Pass 3: flag baserunning events so they cannot be read as duplicate plate appearances.
+    data = [r for r in rows[1:] if len(r) > max(cols.values())]
+    annotated = 0
+    for i, row in enumerate(data):
+        batter = row[cols[COL_BATTER]].strip()
+        desc = row[cols[COL_DESC]].strip()
+        same_batter_next = i + 1 < len(data) and data[i + 1][cols[COL_BATTER]].strip() == batter
+        if not (same_batter_next or BASERUNNING_RE.search(desc)):
+            continue
+        outs_before = None
+        if col_out is not None and len(row) > col_out:
+            try:
+                outs_before = int(row[col_out].strip())
+            except ValueError:
+                pass
+        outs_made = row[col_ro].upper().count("O") if col_ro is not None and len(row) > col_ro else 0
+        if outs_made and outs_before is not None:
+            nums = [str(outs_before + k) for k in range(1, outs_made + 1)]
+            out_text = f"Out number {' and '.join(nums)} of the half-inning."
+        elif outs_made:
+            out_text = "An out is recorded."
+        else:
+            out_text = "No out is recorded."
+        continues = "the at-bat continues" if same_batter_next else "the at-bat does not resolve on this row"
+        row[cols[COL_DESC]] = (f"BASERUNNING EVENT, not a plate appearance, during {batter}'s at-bat: "
+                               f"{desc}. {out_text} {batter} remains at the plate; {continues}.")
+        annotated += 1
+
     buf = io.StringIO()
     csv.writer(buf, lineterminator="\n").writerows(rows)
 
@@ -176,6 +219,7 @@ def translate(csv_text, batting, defense, source_team_default=None):
         "batters": batters,
         "pitchers": pitchers,
         "next_slot": batting.next_slot,
+        "baserunning_rows_annotated": annotated,
     }
     return buf.getvalue(), mapping, warnings
 
@@ -238,6 +282,8 @@ def main(argv=None):
     print(f"Defense: {defense_team.get('name')} ({defense.team_id})")
     for src, dst in mapping["pitchers"].items():
         print(f"  P  {src:22s} -> {dst}")
+    if mapping["baserunning_rows_annotated"]:
+        print(f"Baserunning events annotated: {mapping['baserunning_rows_annotated']}")
     for w in warnings:
         print(f"warning: {w}", file=sys.stderr)
     print(f"Wrote {out_path}")

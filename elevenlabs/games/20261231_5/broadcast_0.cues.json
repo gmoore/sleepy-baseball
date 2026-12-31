@@ -1,0 +1,545 @@
+{
+  "audio": "broadcast_0.mp3",
+  "duration_ms": 340240,
+  "cues": [
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 9160,
+      "line": 1,
+      "speaker": "WALT",
+      "context": "llan is on the mound for the Foundrymen."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 16240,
+      "line": 3,
+      "speaker": "WALT",
+      "context": "eads it off. McMillan winds and throws. Over at the knees for strike one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 20160,
+      "line": 5,
+      "speaker": "WALT",
+      "context": "Here's the next one. A little outside. One and one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 26880,
+      "line": 7,
+      "speaker": "WALT",
+      "context": "Millan has his sign. [pause] The pitch. Low, and it's two balls and a strike."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 31920,
+      "line": 9,
+      "speaker": "WALT",
+      "context": "He comes back with the two-one. Halvorsen fouls it straight back. Two an"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 43760,
+      "line": 13,
+      "speaker": "WALT",
+      "context": "Here's the two-two pitch. Halvorsen swings and misses. One away."
+    },
+    {
+      "tag": "baseball_organ_short_2",
+      "time_ms": 49280,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "Tommy Brennan steps in. McMillan delivers. High for ball one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 51040,
+      "line": 15,
+      "speaker": "WALT",
+      "context": "my Brennan steps in. McMillan delivers. High for ball one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 56560,
+      "line": 17,
+      "speaker": "WALT",
+      "context": "nnan settles back in. Here's the pitch. He swings through it, and the count is o"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 62160,
+      "line": 19,
+      "speaker": "WALT",
+      "context": "McMillan into his windup. Brennan fouls it off toward the third-ba"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 68560,
+      "line": 21,
+      "speaker": "WALT",
+      "context": "The next one on the way. Outside. Two balls and two strikes."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 73360,
+      "line": 23,
+      "speaker": "WALT",
+      "context": "Here's the pitch. A fly toward left center. Ray Gallagher"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 87600,
+      "line": 25,
+      "speaker": "WALT",
+      "context": "aseman. McMillan comes set and pitches. Fouled back for strike one."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 92800,
+      "line": 27,
+      "speaker": "WALT",
+      "context": "rennan off first, and here's the pitch. A fly to deep left. Frank Hennessey goes"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 115120,
+      "line": 31,
+      "speaker": "WALT",
+      "context": "oy Pritchard at bat. McMillan delivers. A swing and a miss. Strike one."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 121280,
+      "line": 33,
+      "speaker": "WALT",
+      "context": "McMillan sets again. Here's the pitch. A line drive into short center for a sin"
+    },
+    {
+      "tag": "baseball_organ_short_4",
+      "time_ms": 136880,
+      "line": 35,
+      "speaker": "WALT",
+      "context": "s' pitcher, Bill Hanrahan, is coming up."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 146720,
+      "line": 39,
+      "speaker": "WALT",
+      "context": "hecks Pritchard at second and delivers. A strike on the outside corner. Hanrahan"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 152240,
+      "line": 41,
+      "speaker": "WALT",
+      "context": "Here's the next pitch. Down low. One ball and one strike."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 157600,
+      "line": 43,
+      "speaker": "WALT",
+      "context": "McMillan from the stretch again. Outside this time. Two and one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 163760,
+      "line": 45,
+      "speaker": "WALT",
+      "context": "han waits, and the pitch is on its way. A little high. Three balls and one strik"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 169120,
+      "line": 47,
+      "speaker": "WALT",
+      "context": "Here's the three-one. A fly to right. Joe DiMarco drifts over"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 173120,
+      "line": 47,
+      "speaker": "WALT",
+      "context": "Joe DiMarco drifts over a step or two. He's got it. Pritchard stays at second,"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 189520,
+      "line": 51,
+      "speaker": "WALT",
+      "context": "illan looks back at second and pitches. McCarthy fouls it back. Strike one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 194880,
+      "line": 53,
+      "speaker": "WALT",
+      "context": "The next pitch to McCarthy. Low and away. One and one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 202800,
+      "line": 55,
+      "speaker": "WALT",
+      "context": "es his lead. [pause] McMillan delivers. Inside for ball two."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 207680,
+      "line": 57,
+      "speaker": "WALT",
+      "context": "Here's the two-one pitch. A fly ball well out to left center. Gall"
+    },
+    {
+      "tag": "baseball_crowd_murmur",
+      "time_ms": 245920,
+      "line": 63,
+      "speaker": "WALT",
+      "context": "A, seven fifty-eight on your radio dial."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 250880,
+      "line": 65,
+      "speaker": "WALT",
+      "context": "McCarthy off second. Here's the pitch. Novak takes it for a strike."
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 255120,
+      "line": 67,
+      "speaker": "WALT",
+      "context": "The next one on the way. A ground ball between first and second a"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 281200,
+      "line": 73,
+      "speaker": "WALT",
+      "context": "Kearns sets and throws. Donnelly swings and misses. Strike one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 288640,
+      "line": 75,
+      "speaker": "WALT",
+      "context": "ak eases off the bag. Here's the pitch. Outside. One and one."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 296640,
+      "line": 77,
+      "speaker": "WALT",
+      "context": "o Dutch Van Horn. [pause] The delivery. Low for ball two."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 300960,
+      "line": 79,
+      "speaker": "WALT",
+      "context": "Here's the two-one to Donnelly. He swings and misses. Two and two."
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 307360,
+      "line": 81,
+      "speaker": "WALT",
+      "context": "earns holds at the belt, then delivers. Just off the outside edge. Three and two"
+    },
+    {
+      "tag": "baseball_bat_crack",
+      "time_ms": 312880,
+      "line": 83,
+      "speaker": "WALT",
+      "context": "The full-count pitch. Ground ball up the middle, and Lindstrom"
+    },
+    {
+      "tag": "baseball_glove_pop",
+      "time_ms": 318640,
+      "line": 83,
+      "speaker": "WALT",
+      "context": "field it. He throws to Barlow at first. In time, and that retires the side."
+    },
+    {
+      "tag": "baseball_crowd_light_applause",
+      "time_ms": 321440,
+      "line": 83,
+      "speaker": "WALT",
+      "context": "rst. In time, and that retires the side."
+    },
+    {
+      "tag": "baseball_organ_short_5",
+      "time_ms": 340320,
+      "line": 87,
+      "speaker": "WALT",
+      "context": "en to six. The Foundrymen are coming up."
+    }
+  ],
+  "lines": [
+    {
+      "line": 1,
+      "speaker": "WALT",
+      "start_ms": 0,
+      "end_ms": 9160
+    },
+    {
+      "line": 3,
+      "speaker": "WALT",
+      "start_ms": 9160,
+      "end_ms": 18720
+    },
+    {
+      "line": 5,
+      "speaker": "WALT",
+      "start_ms": 18720,
+      "end_ms": 23120
+    },
+    {
+      "line": 7,
+      "speaker": "WALT",
+      "start_ms": 23120,
+      "end_ms": 29120
+    },
+    {
+      "line": 9,
+      "speaker": "WALT",
+      "start_ms": 29120,
+      "end_ms": 35440
+    },
+    {
+      "line": 11,
+      "speaker": "FRITZ",
+      "start_ms": 35440,
+      "end_ms": 41680
+    },
+    {
+      "line": 13,
+      "speaker": "WALT",
+      "start_ms": 41680,
+      "end_ms": 46560
+    },
+    {
+      "line": 15,
+      "speaker": "WALT",
+      "start_ms": 46560,
+      "end_ms": 52720
+    },
+    {
+      "line": 17,
+      "speaker": "WALT",
+      "start_ms": 52720,
+      "end_ms": 59280
+    },
+    {
+      "line": 19,
+      "speaker": "WALT",
+      "start_ms": 59280,
+      "end_ms": 66000
+    },
+    {
+      "line": 21,
+      "speaker": "WALT",
+      "start_ms": 66000,
+      "end_ms": 71360
+    },
+    {
+      "line": 23,
+      "speaker": "WALT",
+      "start_ms": 71360,
+      "end_ms": 81040
+    },
+    {
+      "line": 25,
+      "speaker": "WALT",
+      "start_ms": 81040,
+      "end_ms": 89280
+    },
+    {
+      "line": 27,
+      "speaker": "WALT",
+      "start_ms": 89280,
+      "end_ms": 102160
+    },
+    {
+      "line": 29,
+      "speaker": "FRITZ",
+      "start_ms": 102160,
+      "end_ms": 109120
+    },
+    {
+      "line": 31,
+      "speaker": "WALT",
+      "start_ms": 109120,
+      "end_ms": 118000
+    },
+    {
+      "line": 33,
+      "speaker": "WALT",
+      "start_ms": 118000,
+      "end_ms": 129280
+    },
+    {
+      "line": 35,
+      "speaker": "WALT",
+      "start_ms": 129280,
+      "end_ms": 136880
+    },
+    {
+      "line": 37,
+      "speaker": "FRITZ",
+      "start_ms": 136880,
+      "end_ms": 143280
+    },
+    {
+      "line": 39,
+      "speaker": "WALT",
+      "start_ms": 143280,
+      "end_ms": 150400
+    },
+    {
+      "line": 41,
+      "speaker": "WALT",
+      "start_ms": 150400,
+      "end_ms": 155360
+    },
+    {
+      "line": 43,
+      "speaker": "WALT",
+      "start_ms": 155360,
+      "end_ms": 160160
+    },
+    {
+      "line": 45,
+      "speaker": "WALT",
+      "start_ms": 160160,
+      "end_ms": 166720
+    },
+    {
+      "line": 47,
+      "speaker": "WALT",
+      "start_ms": 166720,
+      "end_ms": 176880
+    },
+    {
+      "line": 49,
+      "speaker": "FRITZ",
+      "start_ms": 176880,
+      "end_ms": 183360
+    },
+    {
+      "line": 51,
+      "speaker": "WALT",
+      "start_ms": 183360,
+      "end_ms": 192760
+    },
+    {
+      "line": 53,
+      "speaker": "WALT",
+      "start_ms": 192760,
+      "end_ms": 197600
+    },
+    {
+      "line": 55,
+      "speaker": "WALT",
+      "start_ms": 197600,
+      "end_ms": 204480
+    },
+    {
+      "line": 57,
+      "speaker": "WALT",
+      "start_ms": 204480,
+      "end_ms": 218080
+    },
+    {
+      "line": 59,
+      "speaker": "WALT",
+      "start_ms": 218080,
+      "end_ms": 228080
+    },
+    {
+      "line": 61,
+      "speaker": "FRITZ",
+      "start_ms": 228080,
+      "end_ms": 235440
+    },
+    {
+      "line": 63,
+      "speaker": "WALT",
+      "start_ms": 235440,
+      "end_ms": 245920
+    },
+    {
+      "line": 65,
+      "speaker": "WALT",
+      "start_ms": 245920,
+      "end_ms": 253200
+    },
+    {
+      "line": 67,
+      "speaker": "WALT",
+      "start_ms": 253200,
+      "end_ms": 264000
+    },
+    {
+      "line": 69,
+      "speaker": "WALT",
+      "start_ms": 264000,
+      "end_ms": 271760
+    },
+    {
+      "line": 71,
+      "speaker": "FRITZ",
+      "start_ms": 271760,
+      "end_ms": 278720
+    },
+    {
+      "line": 73,
+      "speaker": "WALT",
+      "start_ms": 278720,
+      "end_ms": 284640
+    },
+    {
+      "line": 75,
+      "speaker": "WALT",
+      "start_ms": 284640,
+      "end_ms": 290920
+    },
+    {
+      "line": 77,
+      "speaker": "WALT",
+      "start_ms": 290920,
+      "end_ms": 298360
+    },
+    {
+      "line": 79,
+      "speaker": "WALT",
+      "start_ms": 298360,
+      "end_ms": 303800
+    },
+    {
+      "line": 81,
+      "speaker": "WALT",
+      "start_ms": 303800,
+      "end_ms": 310960
+    },
+    {
+      "line": 83,
+      "speaker": "WALT",
+      "start_ms": 310960,
+      "end_ms": 321440
+    },
+    {
+      "line": 85,
+      "speaker": "FRITZ",
+      "start_ms": 321440,
+      "end_ms": 326320
+    },
+    {
+      "line": 87,
+      "speaker": "WALT",
+      "start_ms": 326160,
+      "end_ms": 340320
+    }
+  ]
+}
